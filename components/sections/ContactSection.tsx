@@ -152,11 +152,10 @@ export default function ContactSection({ onBookCall }: { onBookCall: () => void 
                     onChange={e => setForm(f => ({ ...f, [field.key]: e.target.value }))}
                     placeholder={field.placeholder}
                     required
-                    className="w-full px-4 py-3 rounded-xl text-sm text-white placeholder-[#4B5563] outline-none focus:ring-1 transition-all"
+                    className="w-full px-4 py-3 rounded-xl text-sm text-white placeholder-[#4B5563] outline-none transition-all"
                     style={{
                       background: 'rgba(255,255,255,0.04)',
                       border: '1px solid rgba(255,255,255,0.08)',
-                      focusRingColor: '#2F6BFF',
                     }}
                     onFocus={e => e.target.style.borderColor = '#2F6BFF'}
                     onBlur={e => e.target.style.borderColor = 'rgba(255,255,255,0.08)'}
