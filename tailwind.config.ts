@@ -36,8 +36,7 @@ const config: Config = {
         'fade-in': 'fade-in 0.8s ease forwards',
         'beam': 'beam 3s linear infinite',
         'orbit': 'orbit 12s linear infinite',
-        'orbit-reverse': 'orbit 16s linear infinite reverse',
-        'typewriter': 'typewriter 3.5s steps(40) infinite',
+        'orbit-reverse': 'orbit-reverse 16s linear infinite',
         'blink': 'blink 1s step-end infinite',
       },
       keyframes: {
@@ -67,9 +66,10 @@ const config: Config = {
           '100%': { opacity: '1' },
         },
         beam: {
-          '0%': { transform: 'translateX(-100%) scaleX(0.5)', opacity: '0' },
-          '50%': { opacity: '1' },
-          '100%': { transform: 'translateX(200%) scaleX(0.5)', opacity: '0' },
+          '0%': { left: '-20%', opacity: '0' },
+          '20%': { opacity: '0.8' },
+          '80%': { opacity: '0.8' },
+          '100%': { left: '120%', opacity: '0' },
         },
         orbit: {
           '0%': { transform: 'rotate(0deg) translateX(120px) rotate(0deg)' },
@@ -79,20 +79,9 @@ const config: Config = {
           '0%': { transform: 'rotate(0deg) translateX(160px) rotate(0deg)' },
           '100%': { transform: 'rotate(-360deg) translateX(160px) rotate(360deg)' },
         },
-        typewriter: {
-          '0%, 10%': { width: '0' },
-          '40%, 60%': { width: '100%' },
-          '90%, 100%': { width: '0' },
-        },
         blink: {
           '0%, 100%': { opacity: '1' },
           '50%': { opacity: '0' },
-        },
-        beam: {
-          '0%': { left: '-20%', opacity: '0' },
-          '20%': { opacity: '0.8' },
-          '80%': { opacity: '0.8' },
-          '100%': { left: '120%', opacity: '0' },
         },
       },
       backgroundSize: {
